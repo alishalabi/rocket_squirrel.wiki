@@ -2,8 +2,8 @@ Objective
 To collect enough "coins" to advance to higher levels. Each level can be a different country (different backgrounds, enemy skins, etc), with a final goal of circling the world. [Instead of countries: different U.S. states].
 
 Characters
-Hero: 
-Enemies:
+Hero: Squirrel with jump-pack named Tommy Tucker. [Opening scene - "As long as he could remember, all Tommy Tucker ever wanted to do was travel the world..."]
+Enemies: 
 
 Gameplay Mechanics
 The player guides the hero up and down through a scroller game, while trying to collect "coins" (acorns, etc) and avoid from "bombs." Once a character collects enough "coins" they will advance to higher levels and have access to more exciting "power-ups".
@@ -11,11 +11,29 @@ The player guides the hero up and down through a scroller game, while trying to 
 Technical
 Controls: Will use the touch screen to apply impulse (similar to flappy). Collisions with "bombs" will end the game. 
 Power-Ups: Each level will have a unique "power-up" that will have fun animations/particle effects. [MVP: single power-up].
-Scenes: Each level will be a different country (or maybe U.S. state). Amount of detail in each level can be modified as time-allowed. [MVP: will have single background].
-Continue Mode: Still unsure. Pay to continue?
-Particule effects: 
+Scenes: Each level will be a different country (or maybe U.S. state) and have a corresponding background. Amount of detail in each level can be modified as time-allowed. [MVP: will have single background]. If time will allow: different "bombs" in each level.
+Continue Mode: Pay to continue?
+Particle effects: 
 
 Level Design
-The character will scroll at a constant rate in one direction through each level. There will be semi-random "bomb" generation, with scaling difficulty each level. There will be an upper and lower boundary, collision with these physical boundaries will not 
+The character will scroll at a constant rate in one direction through each level. There will be semi-random "bomb" generation, with scaling difficulty each level. There will be an upper and lower boundary, collision with these physical boundaries will not end the game. 
+Each level will have a different background
 
 MVP Milestones
+- Hero moves right (background moves)
+- Random "coin" generation
+- Detection with "coin" - keep score
+- Random "bomb" generation
+- Detection with "bomb" - game over
+- Design home screen
+- Design Level 1
+- Design Level 2
+- Design Level 3
+- Transition between levels
+- Level selection from home screen
+- Background customization 
+- Power Ups
+- Particle effects for jetpack
+- Particle effects for "coin" detection
+- Particle effects for "bomb" detection 
+- Particle effects for power ups
